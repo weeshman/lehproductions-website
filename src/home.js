@@ -52,7 +52,7 @@ films.forEach((f,i)=>{
  const pic=()=>{let a=document.createElement('img');a.alt='';a.src=f.poster;return a};
  let p=document.createElement('div');p.className='scene';p.setAttribute('aria-hidden','true');p.append(pic());$('scenes').append(p);previews.push(p);
  let b=document.createElement('button');b.setAttribute('aria-label','Show '+f.title);b.append(pic());b.onclick=()=>show(i);$('strip').append(b);thumbs.push(b);
- let item=document.createElement('button');item.append(pic(),f.title);item.onclick=()=>{modal.close();show(i);work.scrollIntoView()};$('projects').append(item)
+ let item=document.createElement('a');item.href=f.url;item.append(pic(),f.title);$('projects').append(item)
 });
 document.addEventListener('keydown',e=>{
  if(modal.open||e.ctrlKey||e.metaKey||e.altKey||area<0)return;

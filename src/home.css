@@ -51,7 +51,7 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;background:black}#close{
 dialog.list{width:min(840px,93vw);max-height:85dvh;background:#f5efe3;color:#201e19;padding:1.2rem 1.7rem}
 dialog.list header{padding:0;font:400 36px Display,Georgia;margin-bottom:15px}
 #projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3em}
-#projects button{text-align:left;font-size:18px}#projects img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:6px}#projects button:hover{text-decoration:underline}
+#projects a{text-align:left;font-size:18px}#projects img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:6px}#projects a:hover{text-decoration:underline}
 [hidden]{display:none!important}
 @media(max-aspect-ratio:1/1){
 html{--edge:5.6vw}.top,#work .top{top:max(6vw,env(safe-area-inset-top))}.logo{width:19vw}nav{gap:4.8vw}.foot{bottom:max(7vw,env(safe-area-inset-bottom))}
@@ -61,10 +61,11 @@ html{--edge:5.6vw}.top,#work .top{top:max(6vw,env(safe-area-inset-top))}.logo{wi
 #feature{width:88%;left:var(--edge);top:auto;bottom:21vw;transform:none}h3{font-size:18vw;margin:3vw 0 5vw}.long{font-size:14vw}.extra{font-size:11vw}#visit{gap:3vw}
 .eyebrow:before{width:8vw}#strip,.arrows{gap:2vw}#strip button{width:11vw}#strip button[aria-pressed=true]{outline-offset:2px}.count{display:none}
 .bio{grid-template-columns:1fr;gap:9vw}.bio img{aspect-ratio:1.45}.bio h2{font-size:14vw;margin:4vw 0 5vw}.bio p{font-size:18px}#about{padding-top:10vw}#contact{margin-top:7vw}footer{margin-top:10vw;padding:6vw 0}
-dialog.list{padding:12px 18px}#projects{gap:1rem}#projects button{font-size:16px}}
+dialog.list{padding:12px 18px}#projects{gap:1rem}#projects a{font-size:16px}}
 @media(max-width:380px){.clock{display:none}.arrows .round,.arrows .pause{width:38px}}
 @media(max-width:960px) and (orientation:landscape){.clock{display:none}.down{left:59%;white-space:nowrap}.count{display:none}}
 @media(max-width:620px) and (orientation:landscape){.down{left:auto;right:18%;transform:none}.arrows .round,.arrows .pause{width:36px}.arrows{gap:1.4vw}}
 @media(max-width:540px){#about .eyebrow{letter-spacing:.06em;gap:.6em}#about .eyebrow:before{display:none}}
 @media(max-height:520px) and (orientation:landscape){.panel{min-height:300px}.top,#work .top{top:3vh}.logo{width:10vw}.watch .round{width:46px}.watch span:nth-child(2){font-size:28px}#feature{top:45%}h3{font-size:14vh;margin:2vh 0 3vh}.long,.extra{font-size:10vh}dialog:not(.list){width:min(100vw,177.77dvh);max-height:100dvh}dialog:not(.list) header{position:absolute;right:0;top:0;z-index:1;background:#1117;height:38px;padding:0}dialog:not(.list) #modalTitle{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media(max-width:420px){nav{font-size:15px;gap:3.25vw}} @media(max-width:345px){.logo{width:16vw}nav{font-size:14px}} #projects a{display:block} 
