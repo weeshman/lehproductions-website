@@ -76,3 +76,5 @@ h1{font-size:clamp(60px,17vw,112px);margin:5vw 0 6vw -.035em}
 
 .tools{justify-content:flex-end}
 #announce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.credit{margin-top:2.4vw}
+@media(max-width:760px){.credit{margin-top:5.6vw}}
