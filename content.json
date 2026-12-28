@@ -1,0 +1,1416 @@
+{
+ "site": {
+  "name": "LEH Productions",
+  "url": "https://www.lehproductions.com",
+  "imageSizes": {
+   "fly-home-cover": [
+    2500,
+    1406
+   ],
+   "dreamlab-cover": [
+    2500,
+    1406
+   ],
+   "aria-music-cover": [
+    2500,
+    1406
+   ],
+   "delphidigital-cover": [
+    1920,
+    1080
+   ],
+   "tigerbob-cover": [
+    2500,
+    1406
+   ],
+   "efdot-cover": [
+    2500,
+    1406
+   ],
+   "ratthew-cover": [
+    2500,
+    1406
+   ],
+   "hlavb-cover": [
+    2500,
+    1406
+   ],
+   "connectthedots-cover": [
+    2500,
+    1406
+   ],
+   "riverwalk-cover": [
+    2500,
+    1406
+   ],
+   "flynns-cover": [
+    2500,
+    2500
+   ],
+   "contact-photo": [
+    2500,
+    1667
+   ],
+   "about-photo": [
+    2500,
+    1667
+   ],
+   "reel-2-poster": [
+    1920,
+    1080
+   ],
+   "home-photo": [
+    2500,
+    1667
+   ],
+   "home-photo-2": [
+    2500,
+    1667
+   ],
+   "aria-music-banner": [
+    2500,
+    1406
+   ],
+   "dreamlab-banner": [
+    2500,
+    1406
+   ],
+   "fly-home-banner": [
+    2500,
+    1602
+   ],
+   "hlavb-banner": [
+    2500,
+    1406
+   ],
+   "hlavb-video-poster": [
+    2500,
+    1406
+   ],
+   "ratthew-banner": [
+    2500,
+    1406
+   ],
+   "efdot-banner": [
+    2500,
+    1406
+   ],
+   "efdot-video-poster": [
+    2500,
+    1406
+   ],
+   "tigerbob-banner": [
+    2500,
+    1406
+   ],
+   "tigerbob-video-poster": [
+    2500,
+    1406
+   ],
+   "flynns-banner": [
+    2500,
+    1406
+   ],
+   "flynns-video-poster": [
+    2500,
+    1406
+   ],
+   "riverwalk-banner": [
+    2500,
+    1406
+   ],
+   "riverwalk-video-poster": [
+    2500,
+    1406
+   ],
+   "connectthedots-banner": [
+    2500,
+    1406
+   ]
+  },
+  "social": [
+   {
+    "name": "Contact",
+    "href": "/contact"
+   },
+   {
+    "name": "X",
+    "href": "https://x.com/__weesh__"
+   },
+   {
+    "name": "Vimeo",
+    "href": "https://vimeo.com/user33455357"
+   },
+   {
+    "name": "Instagram",
+    "href": "http://instagram.com/__weesh__"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "path": "",
+   "title": "LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      18,
+      25
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/11/10",
+       "desktop": "1/6/9/22",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h1",
+         "center": true,
+         "html": "<span class=\"blue\">Cinematic Storytelling. <br>Crafted with Intent. </span>"
+        },
+        {
+         "tag": "p",
+         "center": true,
+         "html": "A few highlights from my work as a director, cinematographer and editor, including documentaries, artist profiles and personal projects. I’m often involved from the initial idea through the final edit, working closely with the people on camera to tell their stories."
+        },
+        {
+         "tag": "p",
+         "html": ""
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "phone": "11/2/19/10",
+       "desktop": "9/4/26/24",
+       "z": 2,
+       "video": "reel",
+       "fit": "contain",
+       "seconds": 40
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      15,
+      13
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/9/10",
+       "desktop": "1/2/11/13",
+       "z": 0,
+       "justify": [
+        "start",
+        "center"
+       ],
+       "html": [
+        {
+         "tag": "h3",
+         "html": "<span class=\"blue\">Vision that sells. Stories that stick.</span>"
+        },
+        {
+         "tag": "p",
+         "html": "<span class=\"blue\">This commercial reel showcases my work with brands, businesses, and creators who understand that great visuals drive results. From artist’s stories to capturing moments that set a business apart, I approach every frame with a focus on clean composition, compelling movement, and emotional clarity. Whether you’re selling a product or shaping a brand, I will help bring your vision to life with cinematic polish and purpose.</span>"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "phone": "9/2/15/10",
+       "desktop": "1/14/11/26",
+       "z": 1,
+       "video": "reel-2",
+       "fit": "cover",
+       "seconds": 30,
+       "poster": "reel-2-poster"
+      },
+      {
+       "type": "line",
+       "phone": "15/2/16/10",
+       "desktop": "13/2/14/26",
+       "z": 2,
+       "justify": [
+        "center",
+        "center"
+       ]
+      }
+     ]
+    },
+    {
+     "height": "large",
+     "rows": [
+      23,
+      26
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/5/10",
+       "desktop": "1/9/3/19",
+       "z": 2,
+       "html": [
+        {
+         "tag": "h1",
+         "center": true,
+         "html": "<span class=\"blue\">Want To Learn More?</span>"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "phone": "5/2/7/10",
+       "desktop": "3/11/4/17",
+       "z": 7,
+       "html": [
+        {
+         "tag": "p",
+         "center": true,
+         "html": "<span class=\"blue\">Click Below!</span>"
+        }
+       ]
+      },
+      {
+       "type": "button",
+       "phone": "7/2/9/6",
+       "desktop": "4/5/5/10",
+       "z": 5,
+       "justify": [
+        "center",
+        "center"
+       ],
+       "text": "More About Me",
+       "href": "/about"
+      },
+      {
+       "type": "image",
+       "phone": "9/2/17/7",
+       "desktop": "5/5/22/15",
+       "z": 0,
+       "img": "home-photo",
+       "alt": ""
+      },
+      {
+       "type": "image",
+       "phone": "14/5/22/10",
+       "desktop": "10/13/27/23",
+       "z": 3,
+       "img": "home-photo-2",
+       "alt": ""
+      },
+      {
+       "type": "button",
+       "phone": "22/5/24/9",
+       "desktop": "9/18/10/23",
+       "z": 6,
+       "justify": [
+        "center",
+        "center"
+       ],
+       "text": "More Work",
+       "href": "/projects"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "projects",
+   "title": "Projects — LEH Productions",
+   "grid": [
+    {
+     "href": "/projects/fly-home",
+     "title": "Fly Home",
+     "img": "fly-home-cover",
+     "logo": "fly-home-logo"
+    },
+    {
+     "href": "/projects/dreamlab",
+     "title": "Dreamlab",
+     "img": "dreamlab-cover"
+    },
+    {
+     "href": "/projects/aria-music",
+     "title": "Aria Music",
+     "img": "aria-music-cover"
+    },
+    {
+     "href": "/projects/delphidigital",
+     "title": "Standard Bots/Robostrategy/Delphi Digital",
+     "img": "delphidigital-cover"
+    },
+    {
+     "href": "/projects/tigerbob",
+     "title": "Tigerbob Global",
+     "img": "tigerbob-cover"
+    },
+    {
+     "href": "/projects/efdot",
+     "title": "Efdot Studio",
+     "img": "efdot-cover"
+    },
+    {
+     "href": "/projects/ratthew",
+     "title": "Ratthew Live Performance",
+     "img": "ratthew-cover"
+    },
+    {
+     "href": "/projects/hlavb",
+     "title": "Here Lies a Vengeful Bitch",
+     "img": "hlavb-cover"
+    },
+    {
+     "href": "/projects/connectthedots",
+     "title": "Connect the Dots Podcast",
+     "img": "connectthedots-cover"
+    },
+    {
+     "href": "/projects/riverwalk",
+     "title": "Riverwalk Landing",
+     "img": "riverwalk-cover"
+    },
+    {
+     "href": "/projects/flynns",
+     "title": "Flynn's Barbershop",
+     "img": "flynns-cover"
+    }
+   ]
+  },
+  {
+   "path": "about",
+   "title": "About — LEH Productions",
+   "sections": [
+    {
+     "height": "small",
+     "rows": [
+      26,
+      26
+     ],
+     "blocks": [
+      {
+       "type": "image",
+       "phone": "2/2/11/9",
+       "desktop": "3/2/21/13",
+       "z": 0,
+       "img": "about-photo",
+       "alt": ""
+      },
+      {
+       "type": "text",
+       "phone": "1/7/4/10",
+       "desktop": "3/16/7/26",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": ""
+        },
+        {
+         "tag": "p",
+         "html": ""
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "phone": "12/2/26/9",
+       "desktop": "3/15/12/26",
+       "z": 2,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Creative Cinematographer. Story-First Filmmaker."
+        },
+        {
+         "tag": "p",
+         "html": "My name is Luis Hernandez and I’m a filmmaker driven by rhythm, emotion, and the little details that make a frame feel alive.<br>Over the past five years, I’ve told stories that range from heartfelt to high-energy, partnering with brands, artists, and personalities like CC Sabathia, The Kid Mero, and Tracy Morgan."
+        },
+        {
+         "tag": "p",
+         "html": "My style is rooted in cinematic storytelling: intentional, human, and built to resonate. Whether I’m shooting a commercial, a podcast, a branded doc, or a punchy social spot, I approach every project with the same focus: make it look beautiful, and make it mean something. My experience with sound design and video production will help us create an engaging and aesthetically pleasing video."
+        },
+        {
+         "tag": "p",
+         "html": "Let’s bring your vision to life with clarity, creativity, and intent!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "contact",
+   "title": "Contact — LEH Productions",
+   "sections": [
+    {
+     "height": "small",
+     "rows": [
+      24,
+      22
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/3/3/9",
+       "desktop": "1/8/4/20",
+       "z": 1,
+       "justify": [
+        "start",
+        "center"
+       ],
+       "html": [
+        {
+         "tag": "h2",
+         "center": true,
+         "html": "Contact"
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "phone": "8/2/19/10",
+       "desktop": "7/4/21/24",
+       "z": 0,
+       "img": "contact-photo",
+       "alt": ""
+      },
+      {
+       "type": "text",
+       "phone": "3/3/10/9",
+       "desktop": "4/8/10/20",
+       "z": 2,
+       "html": [
+        {
+         "tag": "p",
+         "center": true,
+         "html": "I would love to work with you to achieve your creative vision!<br><br><a href=\"mailto:luisrevive@gmail.com\" target=\"_blank\">luisrevive@gmail.com</a>"
+        },
+        {
+         "tag": "p",
+         "html": ""
+        },
+        {
+         "tag": "p",
+         "html": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "projects/fly-home",
+   "title": "Fly Home — LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      19
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "7/4/9/7",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "<span class=\"cream\"><strong>Fly Home</strong></span>"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "fly-home-banner",
+      "tint": "cream",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      5
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "1/2/6/26",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Fly Home is a feature documentary about sculptor Tom Holmes. I’ve been following Tom and will continue to follow him over the course of the next few years as he turns 50 acres of land into a sculpture park for his final collection. The film takes its name from Tom’s homing pigeons and their instinct to find their way back home. Below, you can watch the first teaser for the film."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      20
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/9/10",
+       "desktop": "2/4/19/24",
+       "z": 1,
+       "video": "fly-home-video",
+       "fit": "contain",
+       "seconds": 86
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "next": {
+     "href": "/projects/dreamlab",
+     "title": "Dreamlab"
+    }
+   }
+  },
+  {
+   "path": "projects/dreamlab",
+   "title": "Dreamlab — LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      19
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "7/4/9/7",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "<span class=\"cream\"><strong>Dreamlab</strong></span>"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "dreamlab-banner",
+      "tint": "cream",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      5
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "1/2/6/26",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Produced by cryptocurrency giant, Moonpay, Dreamlab is an ongoing short documentary series focused on the emotional and physical journey of creating art. Each episode focuses on one individual artist and dives into the human side of each person’s story. This concept was created by me from concept to final edit and is something I’m very proud of. Below, you can find a link to episode one or you can click <a href=\"https://www.youtube.com/@dreamlab.series\" target=\"_blank\">here</a> to view the show’s youtube channel."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      19
+     ],
+     "blocks": [
+      {
+       "type": "youtube",
+       "phone": "1/2/9/10",
+       "desktop": "1/4/20/24",
+       "z": 1,
+       "id": "wbA5hirwebY",
+       "start": 3,
+       "title": "Dreamlab, episode one"
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/fly-home",
+     "title": "Fly Home"
+    },
+    "next": {
+     "href": "/projects/aria-music",
+     "title": "Aria Music"
+    }
+   }
+  },
+  {
+   "path": "projects/aria-music",
+   "title": "Aria Music — LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      19
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "7/4/9/7",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "<span class=\"cream\"><strong>Aria Music</strong></span>"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "aria-music-banner",
+      "tint": "cream",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      5
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "1/2/6/26",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Aria Music is a platform helping artists fund their careers through a closer connection with their fans. Working directly with the founder, I developed a promo to introduce the vision behind it. I was responsible for writing, directing, shooting and editing the piece, carrying it from the initial concept through the final cut. Below, you can watch the finished promo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      23
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/9/10",
+       "desktop": "2/4/22/24",
+       "z": 1,
+       "video": "aria-music-video",
+       "fit": "contain",
+       "seconds": 76
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/dreamlab",
+     "title": "Dreamlab"
+    },
+    "next": {
+     "href": "/projects/delphidigital",
+     "title": "Standard Bots/Robostrategy/Delphi Digital"
+    }
+   }
+  },
+  {
+   "path": "projects/delphidigital",
+   "title": "Standard Bots/Robostrategy/Delphi Digital — LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      20
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "7/4/9/11",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "<span class=\"cream\"><strong>Robostrategy/Standard Bots</strong></span><br><span class=\"cream\"><strong>For Delphi Digital</strong></span>"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "delphidigital-cover",
+      "tint": "cream",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      2,
+      8
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "1/2/9/26",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Standard Bots is an American robotics company building industrial robots in New York. During my time as Head of Media at Delphi Digital, I made this short documentary taking viewers inside the company and exploring its place in the future of American manufacturing. The film looks at a larger question through the work happening on the ground: what will it take for the US to compete in robotics? This was created in partnership with Robostrategy. Below, you can watch the teaser. Click <a href=\"https://x.com/RoboStrategy/status/2082467545865441624?s=20\" target=\"_blank\">here</a> to watch the full 8 minute doc."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      20
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/9/10",
+       "desktop": "2/4/19/24",
+       "z": 1,
+       "video": "delphidigital-video",
+       "fit": "contain",
+       "seconds": 43
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/aria-music",
+     "title": "Aria Music"
+    },
+    "next": {
+     "href": "/projects/tigerbob",
+     "title": "Tigerbob Global"
+    }
+   }
+  },
+  {
+   "path": "projects/tigerbob",
+   "title": "Tigerbob Global — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      2
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/3/3/9",
+       "desktop": "1/5/3/11",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "color": "cream",
+         "html": "Tigerbob Global"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "tigerbob-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      22,
+      9
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/23/10",
+       "desktop": "1/6/10/22",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Tigerbob is a privately owned clothing company founded by lifelong multidisciplinary artist, Gossamer Rozen. Gossamer uses her incredible talent to create clothing from cashmere and high grade sustainable<br>cotton with her hands.<br>I am responsible for all video/photography content for the brand.<br>Below, you can find an example of a video we made together as well as a<br>few short form examples."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "small",
+     "rows": [
+      22,
+      23
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/7/10",
+       "desktop": "1/5/17/23",
+       "z": 1,
+       "video": "tigerbob-video",
+       "fit": "cover",
+       "seconds": 49,
+       "poster": "tigerbob-video-poster"
+      },
+      {
+       "type": "video",
+       "phone": "7/2/15/10",
+       "desktop": "17/15/24/23",
+       "z": 2,
+       "video": "tigerbob-video-2",
+       "fit": "contain",
+       "seconds": 17,
+       "tall": true
+      },
+      {
+       "type": "video",
+       "phone": "15/2/23/10",
+       "desktop": "17/5/24/13",
+       "z": 3,
+       "video": "tigerbob-video-3",
+       "fit": "contain",
+       "seconds": 12,
+       "tall": true
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/delphidigital",
+     "title": "Standard Bots/Robostrategy/Delphi Digital"
+    },
+    "next": {
+     "href": "/projects/efdot",
+     "title": "Efdot Studio"
+    }
+   }
+  },
+  {
+   "path": "projects/efdot",
+   "title": "Efdot Studio — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      6
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "5/2/7/8",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h2",
+         "center": true,
+         "color": "cream",
+         "html": "Efdot Studio"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "efdot-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      11,
+      6
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/12/10",
+       "desktop": "1/8/7/22",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Efdot is an artist who has worked with a lot of prestigious brands and companies like Topps, Nike, Google, Apple and more. <br>I had the pleasure to work with him to produce a promo teaser<br>for an art collection he is releasing for sale. <br>You can watch the full video below."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      17
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/9/10",
+       "desktop": "1/4/18/24",
+       "z": 2,
+       "video": "efdot-video",
+       "fit": "cover",
+       "seconds": 106,
+       "poster": "efdot-video-poster"
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/tigerbob",
+     "title": "Tigerbob Global"
+    },
+    "next": {
+     "href": "/projects/ratthew",
+     "title": "Ratthew Live Performance"
+    }
+   }
+  },
+  {
+   "path": "projects/ratthew",
+   "title": "Ratthew Live Performance — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      5
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "4/2/6/11",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h2",
+         "color": "cream",
+         "html": "Ratthew Live Performance"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "ratthew-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      18,
+      24
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/11/10",
+       "desktop": "1/7/7/21",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Ratthew is a Houston, Texas born, Springfield, Massachusetts raised emerging country star. He has a large and growing following on TikTok and Instagram. Together, we produced a live studio performance for his cover of “Something In The Orange”. I shot, edited and recorded the raw audio. Watch the performance below."
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "phone": "11/2/19/10",
+       "desktop": "8/4/25/24",
+       "z": 2,
+       "video": "ratthew-video",
+       "fit": "contain",
+       "seconds": 244
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/efdot",
+     "title": "Efdot Studio"
+    },
+    "next": {
+     "href": "/projects/hlavb",
+     "title": "Here Lies a Vengeful Bitch"
+    }
+   }
+  },
+  {
+   "path": "projects/hlavb",
+   "title": "Here Lies a Vengeful Bitch — LEH Productions",
+   "sections": [
+    {
+     "height": "medium",
+     "rows": [
+      7,
+      8
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/1/4/11",
+       "desktop": "7/2/9/20",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h2",
+         "color": "cream",
+         "html": "Here Lies A Vengeful Bitch"
+        }
+       ]
+      }
+     ],
+     "align": "bottom",
+     "banner": {
+      "img": "hlavb-banner",
+      "tint": "dark",
+      "tintOpacity": 0.0
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      6,
+      6
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/7/10",
+       "desktop": "1/6/7/22",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Codie Crowley is a young adult horror author signed by Disney Hyperion. Her debut book “Here Lies A Vengeful Bitch”, smashed onto the scene with acclaim from audiences and critics alike. Below, you can watch the visual teaser that I was responsible for scripting, shooting and editing."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "small",
+     "rows": [
+      6,
+      17
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/7/10",
+       "desktop": "1/4/18/24",
+       "z": 1,
+       "video": "hlavb-video",
+       "fit": "cover",
+       "seconds": 83,
+       "poster": "hlavb-video-poster"
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/ratthew",
+     "title": "Ratthew Live Performance"
+    },
+    "next": {
+     "href": "/projects/connectthedots",
+     "title": "Connect the Dots Podcast"
+    }
+   }
+  },
+  {
+   "path": "projects/connectthedots",
+   "title": "Connect the Dots Podcast — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      5
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "4/3/6/10",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h2",
+         "color": "cream",
+         "html": "Connect the Dots Podcast"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "connectthedots-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      8,
+      7
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/9/10",
+       "desktop": "1/7/8/21",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Connect the Dots was a vibrant, celebrity-focused podcast that groups fun pop-culture games with heartfelt interviews.<br>Although it only lasted one season, the podcast was filled with star power with names like CC Sabathia, Tracy Morgan, Flava Flav &amp; The Kid Mero. Below, you can find an episode of the show where I was responsible for production and post production from lighting to audio to video."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "small",
+     "rows": [
+      6,
+      22
+     ],
+     "blocks": [
+      {
+       "type": "youtube",
+       "phone": "1/2/7/10",
+       "desktop": "1/4/18/24",
+       "z": 1,
+       "id": "RynbbNQf2d8",
+       "start": 209,
+       "title": "Stephen A. Smith - Sports' Biggest Personality - Episode 9"
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/hlavb",
+     "title": "Here Lies a Vengeful Bitch"
+    },
+    "next": {
+     "href": "/projects/riverwalk",
+     "title": "Riverwalk Landing"
+    }
+   }
+  },
+  {
+   "path": "projects/riverwalk",
+   "title": "Riverwalk Landing — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      4
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/3/3/9",
+       "desktop": "3/2/5/8",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h2",
+         "color": "cream",
+         "html": "Riverwalk Landing"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "riverwalk-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      18,
+      22
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/11/10",
+       "desktop": "1/7/5/21",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Riverwalk Landing is an apartment complex in Elmwood Park, NJ. I was tasked with creating a welcome video to encourage potential tenants to visit the property. Below, you can watch the final video."
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "phone": "11/2/19/10",
+       "desktop": "6/4/23/24",
+       "z": 2,
+       "video": "riverwalk-video",
+       "fit": "cover",
+       "seconds": 75,
+       "poster": "riverwalk-video-poster"
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/connectthedots",
+     "title": "Connect the Dots Podcast"
+    },
+    "next": {
+     "href": "/projects/flynns",
+     "title": "Flynn's Barbershop"
+    }
+   }
+  },
+  {
+   "path": "projects/flynns",
+   "title": "Flynn's Barbershop — LEH Productions",
+   "sections": [
+    {
+     "height": "large",
+     "rows": [
+      2,
+      6
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/3/10",
+       "desktop": "5/2/7/8",
+       "z": 1,
+       "html": [
+        {
+         "tag": "h2",
+         "color": "cream",
+         "html": "Flynn’s Barbershop"
+        }
+       ]
+      }
+     ],
+     "banner": {
+      "img": "flynns-banner",
+      "tint": "dark",
+      "tintOpacity": 0.15
+     }
+    },
+    {
+     "height": "medium",
+     "rows": [
+      11,
+      6
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "phone": "1/2/12/10",
+       "desktop": "1/8/7/20",
+       "z": 0,
+       "html": [
+        {
+         "tag": "h3",
+         "html": "Flynn’s Barbershop is located in Fair Lawn, NJ. I have worked with Shea on multiple occasions on various different projects. Below, you can find an advertisement I made for his new pomade as well as a short little promo video for social media."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "height": "small",
+     "rows": [
+      14,
+      45
+     ],
+     "blocks": [
+      {
+       "type": "video",
+       "phone": "1/2/7/10",
+       "desktop": "1/4/18/24",
+       "z": 1,
+       "video": "flynns-video",
+       "fit": "cover",
+       "seconds": 74,
+       "poster": "flynns-video-poster"
+      },
+      {
+       "type": "video",
+       "phone": "7/2/15/10",
+       "desktop": "19/4/36/24",
+       "z": 2,
+       "video": "flynns-video-2",
+       "fit": "contain",
+       "seconds": 32
+      }
+     ]
+    }
+   ],
+   "nav": {
+    "prev": {
+     "href": "/projects/riverwalk",
+     "title": "Riverwalk Landing"
+    }
+   }
+  }
+ ]
+}
