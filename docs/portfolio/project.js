@@ -46,11 +46,15 @@ function watch(i){
  function fail(){if(stamp!==seq)return;msg.textContent='Playback interrupted. ';const retry=document.createElement('a');retry.href='#';retry.textContent='Try again';retry.onclick=e=>{e.preventDefault();watch(i)};msg.append(retry)}
  const play=()=>{if(stamp===seq)v.play().catch(()=>{})};
  v.onerror=fail;
- if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=f.src;play();return}
+ // Films start at full 1080p. iPhones have no MediaSource, so they get the 1080p stream directly.
+ if(typeof MediaSource==='undefined'&&v.canPlayType('application/vnd.apple.mpegurl')){v.src=f.src.replace('index.m3u8','1080.m3u8');play();return}
  if(!hlsLib)hlsLib=new Promise((ok,err)=>{const script=document.createElement('script');script.src=data.hls;script.onload=()=>ok(window.Hls);script.onerror=()=>{hlsLib=null;err()};document.head.append(script)});
  hlsLib.then(Hls=>{
  if(stamp!==seq)return;if(!Hls.isSupported())return fail();
- const h=stream=new Hls({capLevelToPlayerSize:true});h.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)fail()});h.once(Hls.Events.MANIFEST_PARSED,play);h.loadSource(f.src);h.attachMedia(v)
+ const h=stream=new Hls({autoStartLoad:false});
+ // Quality only becomes automatic if the connection can't keep up with 1080p.
+ h.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)fail();else if(d.details===Hls.ErrorDetails.BUFFER_STALLED_ERROR&&v.currentTime>0)h.nextLevel=-1});
+ h.once(Hls.Events.MANIFEST_PARSED,()=>{h.currentLevel=h.levels.length-1;h.startLoad();play()});h.loadSource(f.src);h.attachMedia(v)
  }).catch(fail)
 }
 document.querySelectorAll('[data-play]').forEach(el=>el.onclick=()=>watch(Number(el.dataset.play)));

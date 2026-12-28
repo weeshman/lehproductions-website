@@ -40,7 +40,7 @@ for(const x of list){
  assert(!by('loop').paused);by('motion').onclick();assert(by('loop').paused);
  for(const [i,b] of buttons.entries()){
  b.onclick();assert(by('viewer').open&&by('loop').paused);
- const film=data.films[i];assert(by('screen').child.src.includes(film.src||film.id));by('close').onclick();
+ const film=data.films[i];assert(by('screen').child.src.includes(film.src?.replace('index.m3u8','1080.m3u8')||film.id));by('close').onclick();
  assert(!by('screen').child&&by('loop').paused)
  }
  by('motion').onclick();pics[2].onclick();assert(by('loop').paused);events.keydown({key:'ArrowRight',preventDefault(){}});assert(by('caption').textContent.endsWith('1 / 3'));by('close').onclick();assert(!by('loop').paused);
