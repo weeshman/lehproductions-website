@@ -151,170 +151,83 @@
   {
    "path": "",
    "title": "LEH Productions",
-   "sections": [
+   "films": [
     {
-     "height": "medium",
-     "rows": [
-      18,
-      25
-     ],
-     "blocks": [
-      {
-       "type": "text",
-       "phone": "1/2/11/10",
-       "desktop": "1/6/9/22",
-       "z": 0,
-       "html": [
-        {
-         "tag": "h1",
-         "center": true,
-         "html": "<span class=\"blue\">Cinematic Storytelling. <br>Crafted with Intent. </span>"
-        },
-        {
-         "tag": "p",
-         "center": true,
-         "html": "A few highlights from my work as a director, cinematographer and editor, including documentaries, artist profiles and personal projects. I’m often involved from the initial idea through the final edit, working closely with the people on camera to tell their stories."
-        },
-        {
-         "tag": "p",
-         "html": ""
-        }
-       ]
-      },
-      {
-       "type": "video",
-       "phone": "11/2/19/10",
-       "desktop": "9/4/26/24",
-       "z": 2,
-       "video": "reel",
-       "fit": "contain",
-       "seconds": 40
-      }
-     ]
+     "title": "Fly Home",
+     "genre": "Feature documentary",
+     "href": "/projects/fly-home",
+     "poster": "fly-home.webp",
+     "video": "01-Fly-Home.mp4"
     },
     {
-     "height": "medium",
-     "rows": [
-      15,
-      13
-     ],
-     "blocks": [
-      {
-       "type": "text",
-       "phone": "1/2/9/10",
-       "desktop": "1/2/11/13",
-       "z": 0,
-       "justify": [
-        "start",
-        "center"
-       ],
-       "html": [
-        {
-         "tag": "h3",
-         "html": "<span class=\"blue\">Vision that sells. Stories that stick.</span>"
-        },
-        {
-         "tag": "p",
-         "html": "<span class=\"blue\">This commercial reel showcases my work with brands, businesses, and creators who understand that great visuals drive results. From artist’s stories to capturing moments that set a business apart, I approach every frame with a focus on clean composition, compelling movement, and emotional clarity. Whether you’re selling a product or shaping a brand, I will help bring your vision to life with cinematic polish and purpose.</span>"
-        }
-       ]
-      },
-      {
-       "type": "video",
-       "phone": "9/2/15/10",
-       "desktop": "1/14/11/26",
-       "z": 1,
-       "video": "reel-2",
-       "fit": "cover",
-       "seconds": 30,
-       "poster": "reel-2-poster"
-      },
-      {
-       "type": "line",
-       "phone": "15/2/16/10",
-       "desktop": "13/2/14/26",
-       "z": 2,
-       "justify": [
-        "center",
-        "center"
-       ]
-      }
-     ]
+     "title": "Aria Music",
+     "genre": "Brand film",
+     "href": "/projects/aria-music",
+     "poster": "aria.webp",
+     "video": "02-Aria-Music.mp4"
     },
     {
-     "height": "large",
-     "rows": [
-      23,
-      26
-     ],
-     "blocks": [
-      {
-       "type": "text",
-       "phone": "1/2/5/10",
-       "desktop": "1/9/3/19",
-       "z": 2,
-       "html": [
-        {
-         "tag": "h1",
-         "center": true,
-         "html": "<span class=\"blue\">Want To Learn More?</span>"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "phone": "5/2/7/10",
-       "desktop": "3/11/4/17",
-       "z": 7,
-       "html": [
-        {
-         "tag": "p",
-         "center": true,
-         "html": "<span class=\"blue\">Click Below!</span>"
-        }
-       ]
-      },
-      {
-       "type": "button",
-       "phone": "7/2/9/6",
-       "desktop": "4/5/5/10",
-       "z": 5,
-       "justify": [
-        "center",
-        "center"
-       ],
-       "text": "More About Me",
-       "href": "/about"
-      },
-      {
-       "type": "image",
-       "phone": "9/2/17/7",
-       "desktop": "5/5/22/15",
-       "z": 0,
-       "img": "home-photo",
-       "alt": ""
-      },
-      {
-       "type": "image",
-       "phone": "14/5/22/10",
-       "desktop": "10/13/27/23",
-       "z": 3,
-       "img": "home-photo-2",
-       "alt": ""
-      },
-      {
-       "type": "button",
-       "phone": "22/5/24/9",
-       "desktop": "9/18/10/23",
-       "z": 6,
-       "justify": [
-        "center",
-        "center"
-       ],
-       "text": "More Work",
-       "href": "/projects"
-      }
-     ]
+     "title": "Dreamlab",
+     "genre": "Documentary series",
+     "href": "/projects/dreamlab",
+     "poster": "dreamlab.webp",
+     "video": "03-Dreamlab.mp4"
+    },
+    {
+     "title": "Standard Bots",
+     "genre": "Short documentary",
+     "href": "/projects/delphidigital",
+     "poster": "bots.webp",
+     "video": "04-Standard-Bots.mp4"
+    },
+    {
+     "title": "Tigerbob Global",
+     "genre": "Fashion",
+     "href": "/projects/tigerbob",
+     "poster": "tiger.webp",
+     "video": "05-Tigerbob-Global.mp4"
+    },
+    {
+     "title": "Efdot Studio",
+     "genre": "Artist profile",
+     "href": "/projects/efdot",
+     "poster": "street.webp",
+     "video": "06-Efdot-Studio.mp4"
+    },
+    {
+     "title": "Ratthew Live Performance",
+     "genre": "Live performance",
+     "href": "/projects/ratthew",
+     "poster": "ratthew.webp",
+     "video": "07-Ratthew.mp4"
+    },
+    {
+     "title": "Here Lies a Vengeful Bitch",
+     "genre": "Book trailer",
+     "href": "/projects/hlavb",
+     "poster": "red.webp",
+     "video": "08-Here-Lies-a-Vengeful-Bitch.mp4"
+    },
+    {
+     "title": "Connect the Dots Podcast",
+     "genre": "Podcast",
+     "href": "/projects/connectthedots",
+     "poster": "dots.webp",
+     "video": "09-Connect-the-Dots.mp4"
+    },
+    {
+     "title": "Riverwalk Landing",
+     "genre": "Real estate",
+     "href": "/projects/riverwalk",
+     "poster": "river.webp",
+     "video": "10-Riverwalk-Landing.mp4"
+    },
+    {
+     "title": "Flynn's Barbershop",
+     "genre": "Commercial",
+     "href": "/projects/flynns",
+     "poster": "flynn.webp",
+     "video": "11-Flynns-Barbershop.mp4"
     }
    ]
   },

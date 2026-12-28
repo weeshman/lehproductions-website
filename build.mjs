@@ -91,6 +91,37 @@ ${p.nav.next ? `<a class="next${p.nav.next.title.length > 30 ? ' long' : ''}" hr
 <meta property="og:image" content="${site.url}/assets/img/share.png">
 <meta name="twitter:card" content="summary">`;
 
+  const favicons = `<link rel="icon" type="image/png" media="(prefers-color-scheme: light)" href="${asset('img/favicon-light.png')}">
+<link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="${asset('img/favicon-dark.png')}">`;
+
+  // The homepage has its own design. Its CSS and script stay inside the page, so they can't touch the others.
+  if (p.films) {
+    const media = `${root}media/`;
+    const part = f => fs.readFileSync(`src/home.${f}`, 'utf8').trim().replaceAll('{{media}}', media).replaceAll('{{projects}}', link('/projects'));
+    const films = p.films.map(f => ({ title: f.title, genre: f.genre, url: link(f.href), poster: media + f.poster, video: media + f.video }));
+    return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1011">
+<title>${esc(p.title)}</title>
+${meta}
+${favicons}
+<style>
+${part('css')}
+</style>
+</head>
+<body>
+${part('html')}
+<script type="application/json" id="films">${JSON.stringify(films).replace(/</g, '\\u003c')}</script>
+<script>${part('js')}
+</script>
+</body>
+</html>
+`;
+  }
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -98,8 +129,7 @@ ${p.nav.next ? `<a class="next${p.nav.next.title.length > 30 ? ' long' : ''}" hr
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(p.title)}</title>
 ${meta}
-<link rel="icon" type="image/png" media="(prefers-color-scheme: light)" href="${asset('img/favicon-light.png')}">
-<link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="${asset('img/favicon-dark.png')}">
+${favicons}
 <link rel="preload" as="font" type="font/woff2" crossorigin href="${asset('fonts/cormorant-garamond-latin-500-normal.woff2')}">
 <link rel="stylesheet" href="${asset('style.css')}?v=${version}">
 <script defer src="${asset('js/site.js')}?v=${version}"></script>
@@ -129,7 +159,8 @@ ${social}
 }
 
 const write = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
-for (const p of pages) write(`${out}/${p.path || 'index'}.html`, page(p));
+// The projects directory and the project pages are built by src/portfolio/ (at the end of this file).
+for (const p of pages.filter(p => !/^projects(\/|$)/.test(p.path))) write(`${out}/${p.path || 'index'}.html`, page(p));
 write(`${out}/404.html`, page({
   path: '404', title: `Page not found — ${site.name}`, missing: true,
   html: '<section class="section medium"><div class="wrap missing"><h2>Page not found</h2><p><a href="/">Back to the homepage</a></p></div></section>',
@@ -145,4 +176,5 @@ write(`${out}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 ${pages.map(p => `<url><loc>${site.url}/${p.path}</loc></url>`).join('\n')}
 </urlset>
 `);
+await import('./src/portfolio/build-projects.mjs');
 console.log(`Built ${pages.length} pages into ${out}/`);

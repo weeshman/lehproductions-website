@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1011">
 <title>LEH Productions</title>
 <link rel="canonical" href="https://www.lehproductions.com">
 <meta property="og:site_name" content="LEH Productions">
@@ -13,96 +14,172 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" media="(prefers-color-scheme: light)" href="./assets/img/favicon-light.png">
 <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="./assets/img/favicon-dark.png">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/cormorant-garamond-latin-500-normal.woff2">
-<link rel="stylesheet" href="./assets/style.css?v=my6jokdr">
-<script defer src="./assets/js/site.js?v=my6jokdr"></script>
+<style>
+@font-face{font-family:Display;src:url("./media/font.woff2") format("woff2");font-display:swap}
+@font-face{font-family:Body;src:url("./media/body.woff2") format("woff2");font-display:swap}
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth;scroll-snap-type:y proximity;scrollbar-width:thin;scrollbar-color:#9996 #141417;--edge:4.6vw;--warm:#fcf8ee}
+body,h1,h2,p{margin:0}body{font:400 clamp(16px,1.25vw,26px)/1.3 Body,Arial,sans-serif;color:var(--warm);background:#101114}button,a{font:inherit;color:inherit;cursor:pointer;border:0;padding:0;background:none;text-decoration:none;touch-action:manipulation}
+:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+svg{width:1.25em;height:1.25em;flex:none;stroke:currentColor;stroke-width:1.5;fill:none;display:block}
+svg.solid{fill:currentColor;stroke:none}
+.flex,nav{display:flex;align-items:center}.spread{justify-content:space-between}
+#home,#work,#about{scroll-snap-align:start;position:relative;isolation:isolate}
+.panel{height:100vh;height:100svh;min-height:390px;background:#101114;overflow:hidden}
+.back,.scene,.shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:-2}
+.shade{z-index:-1;background:linear-gradient(180deg,rgba(5,7,11,.55),transparent 28%,transparent 62%,rgba(5,7,11,.72))}
+.top,.foot{position:absolute;left:var(--edge);right:var(--edge)}
+.top{top:max(2.4vw,env(safe-area-inset-top))}.foot{bottom:max(3.25vw,env(safe-area-inset-bottom))}
+.logo{display:block;width:clamp(96px,9vw,200px);height:auto;filter:brightness(0) invert(1)}
+nav{gap:3.2vw}nav a,.link{display:flex;align-items:center;gap:.32em;min-height:42px;position:relative}
+nav a:after,.link:after{content:'';position:absolute;bottom:calc(50% - .78em);left:0;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform .27s}
+nav a:hover:after,.link:hover:after{transform:scaleX(1)}.diag{transform:rotate(-45deg);width:1em;height:1em}
+.round{border-radius:50%;border:1px solid #fcf8eec2;display:grid;place-items:center;width:clamp(44px,3.65vw,88px);aspect-ratio:1;transition:background .22s,color .22s;flex:none}
+.round:hover,.with:hover .round{color:#171719;background:var(--warm)}
+.watch{gap:1.35vw}.watch .round{width:clamp(58px,4.9vw,115px)}.watch svg{width:36%;height:36%;margin-left:5%}
+.watch span:nth-child(2){font:400 clamp(34px,3vw,78px)/1 Display,Georgia,serif;letter-spacing:-.04em}
+.clock,.eyebrow,.count,.down{font:400 clamp(12px,.92vw,21px)/1.2 Body,Arial;letter-spacing:.15em;text-transform:uppercase}
+.clock{letter-spacing:.08em;opacity:.88;font-variant-numeric:tabular-nums;gap:1.1vw}
+.clock:before,.eyebrow:before{content:'';height:1px;width:2.6vw;background:currentColor;opacity:.75}
+.down{position:absolute;left:50%;transform:translateX(-50%);gap:1vw;min-height:44px}
+.down svg{transform:rotate(90deg);transition:translate .25s;width:1.5em;height:1.5em}.down:hover svg{translate:0 5px}
+.pause{position:relative;width:clamp(44px,3.65vw,84px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;transition:background .25s}
+.pause:hover{background:#fff2}.pause .ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);stroke-width:2.3}
+.pause .solid{width:34%;height:34%}.pause .progress{stroke-dasharray:100;stroke-dashoffset:100}
+.hidden-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+#work .shade{background:linear-gradient(180deg,#05070e80,transparent 29%,transparent 56%,#05070ed9),linear-gradient(90deg,transparent 33%,#11142450 66%,#0e142366)}
+#work .top{top:3.8vw}#work .top h2{font:400 1em Body,Arial}
+.scene{opacity:0;transition:opacity .6s;overflow:hidden}.scene.active{opacity:1}.scene img,.scene video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#feature{position:absolute;left:57%;top:48%;transform:translateY(-50%);width:41%}
+.eyebrow{gap:1.25em}h3{font:400 9.5vw/.95 Display,Georgia,serif;letter-spacing:-.058em;margin:1.3vw 0 2.9vw -.36vw;text-wrap:balance}
+.long{font-size:6.4vw}.extra{font-size:5.3vw}
+#visit{gap:1vw;font-size:clamp(17px,1.36vw,36px)}#visit .diag{width:1.3em;height:1.3em}
+#strip,.arrows,.count{gap:.8vw}#strip button{width:7.1vw;aspect-ratio:16/9;opacity:.63;transition:opacity .25s}#strip button[aria-pressed=true]{outline:1px solid #fff;outline-offset:.23vw;opacity:1}#strip button:hover{opacity:1}#strip img{width:100%;height:100%;object-fit:cover;display:block}
+.count{margin:0 1.6vw 0 1vw;letter-spacing:.08em;font-size:clamp(13px,1vw,24px)}.count i{width:4vw;height:1px;background:#fff8}.count b{font-weight:400;opacity:.68}
+#prev svg{transform:rotate(180deg)}#about{background:#f4efe5;color:#201e19;padding:7vw var(--edge) 0}
+.bio{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:7vw}.bio img{width:100%;aspect-ratio:1.22;object-fit:cover;display:block}
+.bio h2{font:400 6.7vw/.92 Display,Georgia;letter-spacing:-.055em;margin:2vw 0}
+.bio p{font-size:clamp(17px,1.42vw,34px);max-width:38ch;line-height:1.45}
+#contact{margin-top:2vw;display:inline-flex;align-items:center;gap:.6em;padding-bottom:.25em;border-bottom:1px solid;font-size:clamp(19px,1.6vw,38px)}
+footer{border-top:1px solid #211e1940;margin-top:6vw;padding:2vw 0 2.5vw}footer .logo{filter:brightness(.1);width:100px}footer svg{transform:rotate(-90deg)}
+dialog{color:var(--warm);background:#101114;border:none;padding:0;width:min(94vw,calc((94dvh - 54px)*1.777778),1920px);max-width:100vw;max-height:97dvh;overflow:auto}
+dialog::backdrop{background:rgba(4,5,7,.94)}body:has(dialog[open]){overflow:hidden}
+dialog header{height:54px;padding:0 16px;font-size:clamp(16px,1.2vw,22px)}
+dialog video{display:block;width:100%;aspect-ratio:16/9;background:black}#close{font:300 28px Arial;width:44px;height:44px}
+dialog.list{width:min(840px,93vw);max-height:85dvh;background:#f5efe3;color:#201e19;padding:1.2rem 1.7rem}
+dialog.list header{padding:0;font:400 36px Display,Georgia;margin-bottom:15px}
+#projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3em}
+#projects a{text-align:left;font-size:18px}#projects img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:6px}#projects a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-aspect-ratio:1/1){
+html{--edge:5.6vw}.top,#work .top{top:max(6vw,env(safe-area-inset-top))}.logo{width:19vw}nav{gap:4.8vw}.foot{bottom:max(7vw,env(safe-area-inset-bottom))}
+#home .foot{bottom:max(14svh,80px)}.watch{gap:3.5vw}.watch .round{width:54px}.watch span:nth-child(2){font-size:clamp(28px,7.2vw,44px)}
+.clock{gap:3vw}.clock:before{width:6vw}.down{bottom:calc(-1 * max(10svh,58px));gap:2vw;white-space:nowrap}
+#work .shade{background:linear-gradient(#090c1699,transparent 29%,#0a0c1810 39%,#0a0c18e3 90%)}.scene video,.scene img{object-position:39% 50%}
+#feature{width:88%;left:var(--edge);top:auto;bottom:21vw;transform:none}h3{font-size:18vw;margin:3vw 0 5vw}.long{font-size:14vw}.extra{font-size:11vw}#visit{gap:3vw}
+.eyebrow:before{width:8vw}#strip,.arrows{gap:2vw}#strip button{width:11vw}#strip button[aria-pressed=true]{outline-offset:2px}.count{display:none}
+.bio{grid-template-columns:1fr;gap:9vw}.bio img{aspect-ratio:1.45}.bio h2{font-size:14vw;margin:4vw 0 5vw}.bio p{font-size:18px}#about{padding-top:10vw}#contact{margin-top:7vw}footer{margin-top:10vw;padding:6vw 0}
+dialog.list{padding:12px 18px}#projects{gap:1rem}#projects a{font-size:16px}}
+@media(max-width:380px){.clock{display:none}.arrows .round,.arrows .pause{width:38px}}
+@media(max-width:960px) and (orientation:landscape){.clock{display:none}.down{left:59%;white-space:nowrap}.count{display:none}}
+@media(max-width:620px) and (orientation:landscape){.down{left:auto;right:18%;transform:none}.arrows .round,.arrows .pause{width:36px}.arrows{gap:1.4vw}}
+@media(max-width:540px){#about .eyebrow{letter-spacing:.06em;gap:.6em}#about .eyebrow:before{display:none}}
+@media(max-height:520px) and (orientation:landscape){.panel{min-height:300px}.top,#work .top{top:3vh}.logo{width:10vw}.watch .round{width:46px}.watch span:nth-child(2){font-size:28px}#feature{top:45%}h3{font-size:14vh;margin:2vh 0 3vh}.long,.extra{font-size:10vh}dialog:not(.list){width:min(100vw,177.77dvh);max-height:100dvh}dialog:not(.list) header{position:absolute;right:0;top:0;z-index:1;background:#1117;height:38px;padding:0}dialog:not(.list) #modalTitle{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media(max-width:420px){nav{font-size:15px;gap:3.25vw}} @media(max-width:345px){.logo{width:16vw}nav{font-size:14px}} #projects a{display:block}
+</style>
 </head>
 <body>
-<a class="skip" href="#page">Skip to Content</a>
-<header class="header">
-<a class="logo" href="./index.html"><img src="./assets/img/logo.png" width="1064" height="609" alt="LEH Productions"></a>
-<nav class="links" aria-label="Main">
-<a href="./projects.html">Projects</a>
-<a href="./about.html">About</a>
-<a href="./contact.html">Contact</a>
-</nav>
-<button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
-</header>
-<div class="menu" id="menu" hidden><nav aria-label="Menu">
-<a href="./projects.html">Projects</a>
-<a href="./about.html">About</a>
-<a href="./contact.html">Contact</a>
-</nav></div>
-<main id="page">
-<section class="section medium">
-<div class="wrap"><div class="grid" style="--rows-phone:18;--rows:25">
-<div class="block" style="--phone:1/2/11/10;--desktop:1/6/9/22;--jp:start;--jd:start;z-index:0">
-<div class="text">
-<h1 class="center"><span class="blue">Cinematic Storytelling. <br>Crafted with Intent. </span></h1>
-<p class="center">A few highlights from my work as a director, cinematographer and editor, including documentaries, artist profiles and personal projects. I’m often involved from the initial idea through the final edit, working closely with the people on camera to tell their stories.</p>
-<div class="blank p" aria-hidden="true"></div>
-</div>
-</div>
-<div class="block" style="--phone:11/2/19/10;--desktop:9/4/26/24;--jp:start;--jd:start;z-index:2">
-<div class="player contain" data-src="./assets/video/reel/index.m3u8" data-seconds="40">
-<video playsinline preload="none" poster="./assets/video/reel/poster.jpg"></video>
-</div>
-</div>
-</div></div>
+<main>
+<section id="home" class="panel" aria-labelledby="headline">
+<h1 id="headline" class="hidden-title">Luis Hernandez | Cinematography reel</h1>
+<video id="opening" class="back" aria-hidden="true" muted loop playsinline preload="metadata" poster="./media/opening.jpg"></video>
+<div class="shade"></div>
+<header class="top flex spread"><a href="#home" aria-label="LEH Productions home"><img class="logo" src="./media/logo.png" alt="LEH Productions"></a><nav aria-label="Main"><a href="./projects.html">Projects</a><a href="#about">About</a><a href="#contact">Contact <svg viewBox="0 0 24 24" aria-hidden="true" class="diag"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a></nav></header>
+<div class="foot flex spread">
+<button class="watch with flex" id="watch" aria-haspopup="dialog"><span class="round"><svg viewBox="0 0 24 24" aria-hidden="true" class="solid"><path d="M5 2v20L21 12z"/></svg></span><span>Watch Reel</span><span class="clock flex">00:41</span></button>
+<a href="#work" class="down flex">Selected Work <svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+<button id="heroPause" class="pause" aria-label="Pause background reel"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" opacity=".47"/><circle class="progress" cx="50" cy="50" r="48" pathLength="100"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="solid"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+</div></section>
+<section id="work" class="panel" aria-labelledby="workTitle">
+<div id="scenes"></div><div class="shade"></div>
+<div class="top flex spread"><h2 id="workTitle">Selected Work</h2><button id="browse" class="link" aria-haspopup="dialog">All projects <svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button></div>
+<div id="feature" aria-live="polite"><div class="eyebrow flex" id="genre"></div><h3 id="title"></h3><a class="flex with" id="visit"><span class="round"><svg viewBox="0 0 24 24" aria-hidden="true" class="diag"><path d="M2 12h19M13 4l8 8-8 8"/></svg></span>View project</a></div>
+<div class="foot flex spread"><div id="strip" class="flex"></div><div class="arrows flex"><button id="workPause" class="pause" aria-label="Pause project video"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" opacity=".47"/><circle class="progress" cx="50" cy="50" r="48" pathLength="100"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="solid"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><span class="count flex"><span id="which">01</span><i></i><b>11</b></span><button id="prev" class="round" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M2 12h19M13 4l8 8-8 8"/></svg></button><button id="next" class="round" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M2 12h19M13 4l8 8-8 8"/></svg></button></div></div>
 </section>
-<section class="section medium">
-<div class="wrap"><div class="grid" style="--rows-phone:15;--rows:13">
-<div class="block" style="--phone:1/2/9/10;--desktop:1/2/11/13;--jp:start;--jd:center;z-index:0">
-<div class="text">
-<h3><span class="blue">Vision that sells. Stories that stick.</span></h3>
-<p><span class="blue">This commercial reel showcases my work with brands, businesses, and creators who understand that great visuals drive results. From artist’s stories to capturing moments that set a business apart, I approach every frame with a focus on clean composition, compelling movement, and emotional clarity. Whether you’re selling a product or shaping a brand, I will help bring your vision to life with cinematic polish and purpose.</span></p>
-</div>
-</div>
-<div class="block" style="--phone:9/2/15/10;--desktop:1/14/11/26;--jp:start;--jd:start;z-index:1">
-<div class="player cover" data-src="./assets/video/reel-2/index.m3u8" data-seconds="30">
-<video playsinline preload="none" poster="./assets/img/reel-2-poster-1500.webp"></video>
-</div>
-</div>
-<div class="block" style="--phone:15/2/16/10;--desktop:13/2/14/26;--jp:center;--jd:center;z-index:2">
-<hr>
-</div>
-</div></div>
-</section>
-<section class="section large">
-<div class="wrap"><div class="grid" style="--rows-phone:23;--rows:26">
-<div class="block" style="--phone:1/2/5/10;--desktop:1/9/3/19;--jp:start;--jd:start;z-index:2">
-<div class="text">
-<h1 class="center"><span class="blue">Want To Learn More?</span></h1>
-</div>
-</div>
-<div class="block" style="--phone:5/2/7/10;--desktop:3/11/4/17;--jp:start;--jd:start;z-index:7">
-<div class="text">
-<p class="center"><span class="blue">Click Below!</span></p>
-</div>
-</div>
-<div class="block" style="--phone:7/2/9/6;--desktop:4/5/5/10;--jp:center;--jd:center;z-index:5">
-<a class="button" href="./about.html">More About Me</a>
-</div>
-<div class="block" style="--phone:9/2/17/7;--desktop:5/5/22/15;--jp:start;--jd:start;z-index:0">
-<img class="fill" src="./assets/img/home-photo-1500.webp" srcset="./assets/img/home-photo-500.webp 500w, ./assets/img/home-photo-1000.webp 1000w, ./assets/img/home-photo-1500.webp 1500w, ./assets/img/home-photo-2500.webp 2500w" sizes="(max-width: 767px) 63vw, 42vw" width="2500" height="1667" alt="" loading="lazy" decoding="async">
-</div>
-<div class="block" style="--phone:14/5/22/10;--desktop:10/13/27/23;--jp:start;--jd:start;z-index:3">
-<img class="fill" src="./assets/img/home-photo-2-1500.webp" srcset="./assets/img/home-photo-2-500.webp 500w, ./assets/img/home-photo-2-1000.webp 1000w, ./assets/img/home-photo-2-1500.webp 1500w, ./assets/img/home-photo-2-2500.webp 2500w" sizes="(max-width: 767px) 63vw, 42vw" width="2500" height="1667" alt="" loading="lazy" decoding="async">
-</div>
-<div class="block" style="--phone:22/5/24/9;--desktop:9/18/10/23;--jp:center;--jd:center;z-index:6">
-<a class="button" href="./projects.html">More Work</a>
-</div>
-</div></div>
-</section>
-
+<section id="about" aria-label="About Luis Hernandez"><div class="bio"><img loading="lazy" src="./media/behind.webp" alt="Luis Hernandez on location, checking a camera monitor"><div><div class="eyebrow flex">Director &nbsp; / &nbsp; Cinematographer &nbsp; / &nbsp; Editor</div><h2>Luis Hernandez</h2>
+<p>I’m a New Jersey filmmaker working in documentaries, music and branded films. For my latest documentary, <em>Fly Home</em>, I’m following sculptor Tom Holmes as he turns 50 acres into a sculpture park.</p>
+<a id="contact" href="mailto:luisrevive@gmail.com">luisrevive@gmail.com <svg viewBox="0 0 24 24" aria-hidden="true" class="diag"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a></div></div>
+<footer class="flex spread"><a href="#home"><img class="logo" src="./media/logo.png" alt="LEH Productions"></a><a class="link" href="#home">Back to top <svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M2 12h19M13 4l8 8-8 8"/></svg></a></footer></section>
 </main>
-<footer class="footer">
-<nav class="social" aria-label="Social">
-<a href="./contact.html" aria-label="Contact"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.2" fill="none" stroke="currentColor" stroke-width="3.6"/><path fill="none" stroke="currentColor" stroke-width="3" d="M18.5 23.5h27v17h-27zM19 24l13 10 13-10"/></svg></a>
-<a href="https://x.com/__weesh__" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.2" fill="none" stroke="currentColor" stroke-width="3.6"/><path fill="currentColor" transform="translate(19.5 19.5) scale(1.0417)" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
-<a href="https://vimeo.com/user33455357" target="_blank" rel="noopener" aria-label="Vimeo"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.2" fill="none" stroke="currentColor" stroke-width="3.6"/><path fill="currentColor" transform="translate(17.5 17.5) scale(1.2083)" d="M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z"/></svg></a>
-<a href="http://instagram.com/__weesh__" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30.2" fill="none" stroke="currentColor" stroke-width="3.6"/><path fill="currentColor" transform="translate(17.0 17.0) scale(1.2500)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
-</nav>
-</footer>
+<dialog id="modal" aria-labelledby="modalTitle"><header class="flex spread"><span id="modalTitle">Cinematography Reel</span><button id="close" aria-label="Close">×</button></header><video id="player" aria-label="Luis Hernandez cinematography reel" controls playsinline preload="none"></video><div id="projects" hidden></div></dialog>
+<script type="application/json" id="films">[{"title":"Fly Home","genre":"Feature documentary","url":"./projects/fly-home.html","poster":"./media/fly-home.webp","video":"./media/01-Fly-Home.mp4"},{"title":"Aria Music","genre":"Brand film","url":"./projects/aria-music.html","poster":"./media/aria.webp","video":"./media/02-Aria-Music.mp4"},{"title":"Dreamlab","genre":"Documentary series","url":"./projects/dreamlab.html","poster":"./media/dreamlab.webp","video":"./media/03-Dreamlab.mp4"},{"title":"Standard Bots","genre":"Short documentary","url":"./projects/delphidigital.html","poster":"./media/bots.webp","video":"./media/04-Standard-Bots.mp4"},{"title":"Tigerbob Global","genre":"Fashion","url":"./projects/tigerbob.html","poster":"./media/tiger.webp","video":"./media/05-Tigerbob-Global.mp4"},{"title":"Efdot Studio","genre":"Artist profile","url":"./projects/efdot.html","poster":"./media/street.webp","video":"./media/06-Efdot-Studio.mp4"},{"title":"Ratthew Live Performance","genre":"Live performance","url":"./projects/ratthew.html","poster":"./media/ratthew.webp","video":"./media/07-Ratthew.mp4"},{"title":"Here Lies a Vengeful Bitch","genre":"Book trailer","url":"./projects/hlavb.html","poster":"./media/red.webp","video":"./media/08-Here-Lies-a-Vengeful-Bitch.mp4"},{"title":"Connect the Dots Podcast","genre":"Podcast","url":"./projects/connectthedots.html","poster":"./media/dots.webp","video":"./media/09-Connect-the-Dots.mp4"},{"title":"Riverwalk Landing","genre":"Real estate","url":"./projects/riverwalk.html","poster":"./media/river.webp","video":"./media/10-Riverwalk-Landing.mp4"},{"title":"Flynn's Barbershop","genre":"Commercial","url":"./projects/flynns.html","poster":"./media/flynn.webp","video":"./media/11-Flynns-Barbershop.mp4"}]</script>
+<script>'use strict';
+const $=id=>document.getElementById(id), hero=$('opening'),work=$('work'),modal=$('modal'),player=$('player');
+const films=JSON.parse($('films').textContent), filmURLs=films.map(f=>f.video);
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let selected=0, area=-1, playing=[!reduced.matches,!reduced.matches], lastTouch=null;
+const buttons=[$('heroPause'),$('workPause')], videos=[], previews=[], thumbs=[];
+const playback=(v,on)=>{if(on){if(v.paused) v.play().catch(e=>{if(e.name==='NotAllowedError'&&v===active()){playing[area]=false;sync()}})}else v.pause()};
+function active(){return area===0?hero:area===1?videos[selected]:null}
+function initClip(i){
+ if(videos[i])return videos[i];
+ const v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.preload='metadata';v.setAttribute('aria-hidden','true');v.poster=films[i].poster;v.src=filmURLs[i];previews[i].append(v);videos[i]=v;
+ return v;
+}
+function progress(){
+ const v=active();
+ if(v&&v.duration)buttons[area].querySelector('.progress').style.strokeDashoffset=String(100*(1-v.currentTime/v.duration));
+}
+function sync(){
+ const allowed=!document.hidden&&!modal.open;
+ if(area===1&&allowed&&playing[1])initClip(selected);
+ playback(hero,allowed&&area===0&&playing[0]);
+ videos.forEach((v,i)=>playback(v,allowed&&area===1&&playing[1]&&i===selected));
+ buttons.forEach((b,i)=>{b.setAttribute('aria-label',(playing[i]?'Pause ':'Play ')+(i?'project video':'background reel'));b.querySelector('.solid').innerHTML=playing[i]?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M5 2v20L21 12z"/>'});
+ progress()
+}
+function scrollWatch(){
+ const w=work.getBoundingClientRect(),center=innerHeight/2;
+ const next=w.top>center?0:w.bottom>center?1:-1;
+ if(area!==next){area=next;sync()}
+}
+function show(n){
+ selected=(n+films.length)%films.length;
+ const f=films[selected],first=Math.min(films.length-4,Math.floor(selected/4)*4);
+ previews.forEach((p,i)=>{p.classList.toggle('active',i===selected);thumbs[i].hidden=i<first||i>=first+4;thumbs[i].setAttribute('aria-pressed',String(i===selected))});
+ $('genre').textContent=f.genre;$('title').textContent=f.title;$('title').className=f.title.length>18?'extra':f.title.length>9?'long':'';
+ $('visit').href=f.url;$('visit').setAttribute('aria-label','View '+f.title+' project');$('which').textContent=String(selected+1).padStart(2,'0');
+ if(!reduced.matches&&area===1)$('feature').animate([{opacity:0,translate:'0 8px'},{opacity:1,translate:'0 0'}],{duration:420});
+ if(videos[selected])videos[selected].currentTime=0;sync()
+}
+function openDialog(list){
+ modal.classList.toggle('list',list);$('modalTitle').textContent=list?'All projects':'Cinematography Reel';
+ player.hidden=list;$('projects').hidden=!list;
+ modal.showModal();modal.scrollTop=0;sync();$('close').focus({preventScroll:true});
+ if(!list){player.src="./media/ReelWebV4.mp4";player.muted=false;player.currentTime=0;player.play().catch(()=>{})}
+}
+modal.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load();sync()});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+$('close').onclick=()=>modal.close();$('watch').onclick=()=>openDialog(false);$('browse').onclick=()=>openDialog(true);
+buttons.forEach((b,i)=>b.onclick=()=>{playing[i]=!playing[i];sync()});
+$('next').onclick=()=>show(selected+1);$('prev').onclick=()=>show(selected-1);
+films.forEach((f,i)=>{
+ const pic=()=>{let a=document.createElement('img');a.alt='';a.src=f.poster;return a};
+ let p=document.createElement('div');p.className='scene';p.setAttribute('aria-hidden','true');p.append(pic());$('scenes').append(p);previews.push(p);
+ let b=document.createElement('button');b.setAttribute('aria-label','Show '+f.title);b.append(pic());b.onclick=()=>show(i);$('strip').append(b);thumbs.push(b);
+ let item=document.createElement('a');item.href=f.url;item.append(pic(),f.title);$('projects').append(item)
+});
+document.addEventListener('keydown',e=>{
+ if(modal.open||e.ctrlKey||e.metaKey||e.altKey||area<0)return;
+ if(area===1&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(selected+(e.key==='ArrowLeft'?-1:1))}
+ if(e.code==='Space'&&e.target===document.body){e.preventDefault();buttons[area].click()}
+});
+work.addEventListener('touchstart',e=>{lastTouch=e.touches[0]},{passive:true});
+work.addEventListener('touchend',e=>{if(!lastTouch)return;let x=e.changedTouches[0].clientX-lastTouch.clientX,y=e.changedTouches[0].clientY-lastTouch.clientY;lastTouch=null;if(Math.abs(x)>55&&Math.abs(x)>2*Math.abs(y))show(selected+(x<0?1:-1))},{passive:true});
+addEventListener('scroll',scrollWatch,{passive:true});addEventListener('resize',scrollWatch);document.addEventListener('visibilitychange',()=>{if(document.hidden)player.pause();sync()});
+document.addEventListener('timeupdate',progress,true);
+reduced.addEventListener('change',e=>{playing=[!e.matches,!e.matches];sync()});
+hero.muted=true;hero.src="./media/Opening.mp4";show(0);scrollWatch();
+</script>
 </body>
 </html>
