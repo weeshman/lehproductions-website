@@ -295,66 +295,7 @@
   },
   {
    "path": "about",
-   "title": "About — LEH Productions",
-   "sections": [
-    {
-     "height": "small",
-     "rows": [
-      26,
-      26
-     ],
-     "blocks": [
-      {
-       "type": "image",
-       "phone": "2/2/11/9",
-       "desktop": "3/2/21/13",
-       "z": 0,
-       "img": "about-photo",
-       "alt": ""
-      },
-      {
-       "type": "text",
-       "phone": "1/7/4/10",
-       "desktop": "3/16/7/26",
-       "z": 1,
-       "html": [
-        {
-         "tag": "h3",
-         "html": ""
-        },
-        {
-         "tag": "p",
-         "html": ""
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "phone": "12/2/26/9",
-       "desktop": "3/15/12/26",
-       "z": 2,
-       "html": [
-        {
-         "tag": "h3",
-         "html": "Creative Cinematographer. Story-First Filmmaker."
-        },
-        {
-         "tag": "p",
-         "html": "My name is Luis Hernandez and I’m a filmmaker driven by rhythm, emotion, and the little details that make a frame feel alive.<br>Over the past five years, I’ve told stories that range from heartfelt to high-energy, partnering with brands, artists, and personalities like CC Sabathia, The Kid Mero, and Tracy Morgan."
-        },
-        {
-         "tag": "p",
-         "html": "My style is rooted in cinematic storytelling: intentional, human, and built to resonate. Whether I’m shooting a commercial, a podcast, a branded doc, or a punchy social spot, I approach every project with the same focus: make it look beautiful, and make it mean something. My experience with sound design and video production will help us create an engaging and aesthetically pleasing video."
-        },
-        {
-         "tag": "p",
-         "html": "Let’s bring your vision to life with clarity, creativity, and intent!"
-        }
-       ]
-      }
-     ]
-    }
-   ]
+   "title": "About Luis Hernandez | LEH Productions"
   },
   {
    "path": "contact",
