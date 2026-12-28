@@ -159,8 +159,8 @@ ${social}
 }
 
 const write = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
-// The projects directory and the project pages are built by src/portfolio/ (at the end of this file).
-for (const p of pages.filter(p => !/^projects(\/|$)/.test(p.path))) write(`${out}/${p.path || 'index'}.html`, page(p));
+// The projects directory and the project pages are built by src/portfolio/, and About by src/leh-about/ (at the end of this file).
+for (const p of pages.filter(p => !/^(projects(\/|$)|about$)/.test(p.path))) write(`${out}/${p.path || 'index'}.html`, page(p));
 write(`${out}/404.html`, page({
   path: '404', title: `Page not found — ${site.name}`, missing: true,
   html: '<section class="section medium"><div class="wrap missing"><h2>Page not found</h2><p><a href="/">Back to the homepage</a></p></div></section>',
@@ -177,4 +177,6 @@ ${pages.map(p => `<url><loc>${site.url}/${p.path}</loc></url>`).join('\n')}
 </urlset>
 `);
 await import('./src/portfolio/build-projects.mjs');
+// Last, because it also points every page's About link at the About page.
+await import('./src/leh-about/build-about.mjs');
 console.log(`Built ${pages.length} pages into ${out}/`);
